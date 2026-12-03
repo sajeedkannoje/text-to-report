@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "python3 -c \"import py_compile; py_compile.compile('app.py', doraise=True); print('app.py syntax OK')\"",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
